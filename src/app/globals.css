@@ -1,0 +1,36 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --foreground-rgb: 255, 255, 255;
+  --background-start-rgb: 15, 23, 42;
+  --background-end-rgb: 30, 41, 59;
+}
+
+body {
+  color: rgb(var(--foreground-rgb));
+  background: linear-gradient(
+      to bottom,
+      transparent,
+      rgb(var(--background-end-rgb))
+    )
+    rgb(var(--background-start-rgb));
+  min-height: 100vh;
+}
+
+.streak-highlight {
+  @apply bg-gradient-to-r from-amber-500/20 to-amber-500/5 border-l-4 border-amber-500;
+}
+
+.card {
+  @apply bg-slate-800/50 backdrop-blur-sm border border-slate-700/50 rounded-xl;
+}
+
+.stat-card {
+  @apply card p-4 hover:border-slate-600/50 transition-colors;
+}
+
+.table-row-hover {
+  @apply hover:bg-slate-700/30 transition-colors;
+}
